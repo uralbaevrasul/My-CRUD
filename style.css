@@ -1,0 +1,56 @@
+.container{
+    max-width:1440px ;
+    width: 80%;
+    text-align: center;
+
+}
+
+table {
+    width: 80%;
+    background-color: antiquewhite;
+    height: 100%;
+    text-align: center;
+    margin-top: 20px;
+    border: 1px solid wheat;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.2s ease;
+}
+
+table:hover {
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.15);
+}
+button:hover {
+    box-shadow: 0 10px 28px rgba(176, 2, 2, 0.15);
+}
+
+* {
+    margin: 0 auto;
+    font-size: 20px;
+}
+
+td>button {
+    width: 80%;
+    padding: 20px;
+    background-color: brown;
+    box-shadow: 0 4px 12px rgb(173, 69, 69);
+    transition: 0.2s ease;
+    color: white;
+}
+
+td {
+    border: 1px solid rgb(146, 131, 131);
+    padding: 10px;
+}
+input{
+    padding: 10px;
+    text-align: center;
+}
+.selection{
+    margin: 0 auto;
+}
+.selection>button{
+    background-color: brown;
+    padding: 10px;
+    box-shadow: 0 4px 12px rgb(173, 69, 69);
+    color: white;
+}

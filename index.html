@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body> 
+<div class="container">
+    <br>
+    <div class="selection">
+       <input type="text" placeholder="Ism" id="ism">
+       <input type="number" placeholder="Yosh" id="yosh">
+       <button onclick="qosh()">Qoshing</button>
+    </div>
+    <br><br>
+   <div class="selection">
+       <input type="search" name="search" id="search" placeholder="Qidiruv">
+   <select name="sort" id="sort">
+       <option value="id" id="oID">ID</option>
+       <option value="Ism" id="oIsm">Ism</option>
+       <option value="yosh" id="oYosh">Navbat</option>
+   </select>
+   </div>
+       <br><br>
+       <table >
+           <thead>
+               <td>Id</td>
+               <td>Ism</td>
+               <td>Navbat raqami</td>
+               <td>O'zgartirish</td>
+               <td>O'chirish</td>
+           </thead>
+           <tbody id="body">
+    
+           </tbody>
+       </table>
+   
+</div>
+
+
+    <script src="./main.js"></script>
+</body>
+</html>
